@@ -33,7 +33,7 @@ Une ligne par étape, remplie pendant le travail.
 | Heure | Partie | Actions réalisées | Difficulté rencontrée | Solution trouvée |
 | :---- | :---- | :---- | :---- | :---- |
 | 07:45 | 1 | Remplir les trous dans liste.html | Oublier certaines informations pour remplir les trous | Regarder des anciennes pages html |
-|  | 2 |  |  |  |
+| 08:04 | 2 | Remplir les champs vides du formulaire |  |  |
 |  | 3 |  |  |  |
 |  | 4 |  |  |  |
 |  | 5 |  |  |  |
@@ -43,11 +43,11 @@ Une ligne par étape, remplie pendant le travail.
 
 **Partie 1 : à quoi sert `meta viewport` ? Pourquoi séparer `thead` et `tbody` ?**
 
-> Réponse : ... Separer thead et tbody permet de distincter facilement les donnees de l'entete du tableau 
+> Réponse : ... Separer thead et tbody permet de distinguer facilement les donnees de l'entete du tableau 
 
 **Partie 2 : quelle différence entre `id` et `name` ? Laquelle servira à PHP ?**
 
-> Réponse :
+> Réponse : La difference entre id et name c'est que id est utiliser pour associer un input a un label tandis que name sert a identifier un champ au serveur. name servira a PHP
 
 **Partie 4 : à quelle largeur la navigation se replie-t-elle ? Quelle classe commande ce seuil ?**
 
