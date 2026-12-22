@@ -8,7 +8,7 @@
 | **Durée réelle** | 2h30 |
 | **Dépôt public** | https://github.com/Velo06/m1-pret-materiel.git |
 | **Chemin de ce journal** | `journal/seance-01/journal-seance-01.md` |
-| **Dernier commit** | finalisation journal |
+| **Dernier commit** | preparation seance 2 |
 
 ---
 
