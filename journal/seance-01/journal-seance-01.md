@@ -34,7 +34,7 @@ Une ligne par étape, remplie pendant le travail.
 | :---- | :---- | :---- | :---- | :---- |
 | 07:45 | 1 | Remplir les trous dans liste.html | Oublier certaines informations pour remplir les trous | Regarder des anciennes pages html |
 | 08:04 | 2 | Remplir les champs vides du formulaire |  |  |
-|  | 3 |  |  |  |
+| 08:20 | 3 | Habiller avec bootsatrap | Manque de vision du resultat attendu | demander une illustration a l'IA |
 |  | 4 |  |  |  |
 |  | 5 |  |  |  |
 |  | 6 |  |  |  |
@@ -43,7 +43,7 @@ Une ligne par étape, remplie pendant le travail.
 
 **Partie 1 : à quoi sert `meta viewport` ? Pourquoi séparer `thead` et `tbody` ?**
 
-> Réponse : ... Separer thead et tbody permet de distinguer facilement les donnees de l'entete du tableau 
+> Réponse : meta viewport sert a dimensionner la page html par rapport a la largeur de l'ecran. Separer thead et tbody permet de distinguer facilement les donnees de l'entete du tableau 
 
 **Partie 2 : quelle différence entre `id` et `name` ? Laquelle servira à PHP ?**
 
