@@ -35,7 +35,7 @@ Une ligne par étape, remplie pendant le travail.
 | 07:45 | 1 | Remplir les trous dans liste.html | Oublier certaines informations pour remplir les trous | Regarder des anciennes pages html |
 | 08:04 | 2 | Remplir les champs vides du formulaire |  |  |
 | 08:20 | 3 | Habiller avec bootsatrap | Manque de vision du resultat attendu | demander une illustration a l'IA |
-|  | 4 |  |  |  |
+| 09:00 | 4 | Tester le responsive  |  |  |
 |  | 5 |  |  |  |
 |  | 6 |  |  |  |
 
@@ -51,7 +51,7 @@ Une ligne par étape, remplie pendant le travail.
 
 **Partie 4 : à quelle largeur la navigation se replie-t-elle ? Quelle classe commande ce seuil ?**
 
-> Réponse :
+> Réponse : La navigation se replie en dessous de 992px. C'est le navbar-expand-lg qui commande ce seuil
 
 ---
 
