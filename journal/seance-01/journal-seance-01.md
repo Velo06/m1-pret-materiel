@@ -5,10 +5,10 @@
 | **Numéro ETU** | ETU003269 |
 | **Nom et prénom** | HANTANIRINA Velo Mbolatiana |
 | **Date** | 22/12/2026 |
-| **Durée réelle** |  |
+| **Durée réelle** | 2h30 |
 | **Dépôt public** | https://github.com/Velo06/m1-pret-materiel.git |
 | **Chemin de ce journal** | `journal/seance-01/journal-seance-01.md` |
-| **Dernier commit** |  |
+| **Dernier commit** | finalisation journal |
 
 ---
 
@@ -37,7 +37,7 @@ Une ligne par étape, remplie pendant le travail.
 | 08:20 | 3 | Habiller avec bootsatrap | Incomprehension et manque de vision du resultat attendu | demander une illustration a l'IA |
 | 09:00 | 4 | Tester le responsive  |  |  |
 | 09:13 | 5 | Construire detail.html |  |  |
-|  | 6 |  |  |  |
+| 09:40 | 6 | Defi A: theme sombre pour la page liste.html | syntaxe javascript pour basculer le theme | demander de l'aide a l'IA |
 
 ### Questions posées par le TP
 
@@ -89,8 +89,24 @@ Un bloc par échange. Si aucune IA n'est utilisée, écrivez « aucun usage » e
     }
 - **Réponse retenue** :  explication de mon erreur document.getElementsByTagName("body") par rapport au resultat attendu, puis generation de quelques alternatives pour la fonction basculer()
 - **Réponse rejetée ou modifiée** :  
-- **Vérification effectuée** :  test dans le navigateur
-- **Apprentissage** : 
+- **Vérification effectuée** : implementation de la fonction, test dans le navigateur
+- **Apprentissage** : utilisation exacte des fonctions javascript comme getElementsByTagName
+
+### Échange n° 4
+
+- **Partie / niveau** : Partie 6 
+- **Essai seul avant le prompt** :  10 min
+- **Prompt envoyé** : pourquoi le texte ne change pas: function basculer() {
+        const body = document.body;
+        body.dataset.bsTheme = body.dataset.bsTheme === "dark" ? "light" : "dark";
+        var mode = document.getElementById("mode").innerHTML;
+        console.log("mode: " + mode)
+        mode.textContent = "Mode clair"
+    }
+- **Réponse retenue** :  explication de mon erreur ".innerHTML", correction de la fonction
+- **Réponse rejetée ou modifiée** :  
+- **Vérification effectuée** : correction de la fonction, test dans le navigateur
+- **Apprentissage** : rappel comment changer un texte en javascript
 
 *(Dupliquez le bloc autant de fois que nécessaire.)*
 
@@ -100,14 +116,14 @@ Un bloc par échange. Si aucune IA n'est utilisée, écrivez « aucun usage » e
 
 | Symptôme ou message | Cause trouvée | Correction | Comment l'éviter |
 | :---- | :---- | :---- | :---- |
-|  |  |  |  |
-
+| rendu different du resultat attendu (partie 3) | code inapproprie au resultat attendu | revue de la documentation Bootstrap et changement de code | savoir bien se documenter |
+| le theme ne bascule pas en mode sombre | erreur de fonction javascript (j'ai fait document.getElementByTagName("body") au lieu de document.body, et j'ai aussi fait document.getElementById("mode").innerHTML.textContent au lieu de document.getElementById("mode").textContent) | demander IA | bien comprendre l'utilite de chaque code |
 ---
 
 ## 5\. Défi de niveau 3 (si réalisé)
 
 - **Défi choisi** (A, B, C ou D) :  A
-- **Démarche suivie** :  ajout bouton mode sombre dans liste.html, creation de la fonction basculer tout en bas de la page, demander de l'aide a l'IA, rectification de la fonction, test dans le navigateur, application du theme sombre dans les autres pages html
+- **Démarche suivie** :  ajout bouton mode sombre dans liste.html, creation de la fonction basculer tout en bas de la page, demander de l'aide a l'IA, rectification de la fonction, test dans le navigateur, captures du resultat
 - **Résultat** (captures dans `journal/seance-01/captures/`) :  light.png, dark.png
 - **Limites constatées** :
 
@@ -125,44 +141,56 @@ Pour le défi C (Tailwind), complétez la comparaison :
 ## 6\. Auto-évaluation finale (sans IA, de mémoire)
 
 **1\. Quatre balises sémantiques de structure et leur rôle**
+`<nav>`: navigation rapide
+`<main>`: contenu principal de la page
+`<footer>`: pied de page
+`<hx>`: titre
 
 **2\. Pourquoi associer `label` et champ avec `for` et `id` ?**
+Pour que le champ soit relie a son libelle (for et id meme valeur => libelle pour un champ exact)
 
 **3\. Effet de `col-md-6` à 500 px, puis à 900 px**
+col-md-6 sur 500 px: empilement vertical
+col-md-6 sur 900 px: 2 colonnes cote a cote sur la meme ligne
 
 **4\. Différence entre `container` et `container-fluid`**
+container: contenu au centre
+container-fluid: contenu plein ecran
 
 **5\. Priorité entre `style.css` et Bootstrap pour une même propriété**
+Bootstrap
 
 **6\. Intérêt et coût d'un framework CSS**
+Interet: facile et rapide a utiliser
+Cout: style basique 
 
 ---
 
 ## 7\. Bilan
 
-- **Une notion maintenant claire** :  
+- **Une notion maintenant claire** :  meta viewport
 - **Une notion encore floue** :  
 - **Une ligne de code que je ne saurais pas expliquer** (fichier, ligne) :  
-- **Part du travail assistée par l'IA** (estimation en %) :  
+- **Part du travail assistée par l'IA** (estimation en %) :  15%
 - **Question à poser en début de séance 2** :
 
 ### Niveau perçu après la séance
 
 | Compétence | 1 | 2 | 3 | 4 |
 | :---- | :---- | :---- | :---- | :---- |
-| Structure d'une page HTML | ☐ | ☐ | ☐ | ☐ |
-| Formulaire HTML | ☐ | ☐ | ☐ | ☐ |
-| CSS (sélecteurs, boîte, priorité) | ☐ | ☐ | ☐ | ☐ |
-| Grille Bootstrap | ☐ | ☐ | ☐ | ☐ |
-| Tests responsive | ☐ | ☐ | ☐ | ☐ |
+| Structure d'une page HTML | ☐ | ☐ | ☐ | x |
+| Formulaire HTML | ☐ | ☐ | ☐ | x |
+| CSS (sélecteurs, boîte, priorité) | ☐ | ☐ | x | ☐ |
+| Grille Bootstrap | ☐ | ☐ | x | ☐ |
+| Tests responsive | ☐ | ☐ | x | ☐ |
 
 ---
 
 ## 8\. Liste de contrôle avant rendu
 
-- [ ] Pages validées sans erreur  
-- [ ] Numéro ETU renseigné en tête de journal  
-- [ ] Journal placé dans `journal/seance-01/` du dépôt public  
-- [ ] Captures à 360, 768 et 1280 px dans `journal/seance-01/captures/`  
-- [ ] Sources placées dans `seance-01/`, commits poussés  
-- [ ] Tag `seance-01` créé et poussé
+- [ x ] Pages validées sans erreur  
+- [ x ] Numéro ETU renseigné en tête de journal  
+- [ x ] Journal placé dans `journal/seance-01/` du dépôt public  
+- [ x ] Captures à 360, 768 et 1280 px dans `journal/seance-01/captures/`  
+- [ x ] Sources placées dans `seance-01/`, commits poussés  
+- [ x ] Tag `seance-01` créé et poussé
